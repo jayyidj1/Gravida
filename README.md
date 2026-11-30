@@ -2,3 +2,5 @@
 Aplikasi Skrining ibu hamil menggunakan dilakukan melalui Kartu Skor Poedji Rochjati (KSPR) untuk mendeteksi dini faktor risiko kehamilan dan mencegah komplikasi persalinan.
 
 <img width="1828" height="860" alt="image" src="https://github.com/user-attachments/assets/eade3392-5faf-48a5-be9c-3d284aa9c464" />
+
+Tersedia di playstore : https://play.google.com/store/apps/details?id=com.gravida.myapp
